@@ -8,7 +8,7 @@
  ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚═╝  ╚═╝
 
 Edition:
-##  02/08/2025 by Tsukini
+##  03/08/2025 by Tsukini
 
 File Name:
 ##  init_ncurses.c
@@ -38,6 +38,7 @@ int init_ncurses(void)
     // parametre of ncurses
     res += (cbreak() == KO);                // no wait for enter to read the keys pressed
     res += (noecho() == KO);                // dosen't display the keys pressed
+    res += (start_color() == KO);           // activate the color
     res += (keypad(stdscr, TRUE) == KO);    // allow spécial keys
     if (res != OK)
         return err_prog(UNDEF_ERR, KO, ERR_INFO);
