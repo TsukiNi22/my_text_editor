@@ -14,7 +14,7 @@ File Name:
 ##  map_file.c
 
 File Description:
-##  Transforme the file content to sperated line & size
+##  Transforme the file content to sperated line
 \**************************************************************/
 
 #include "array.h"      // array functions
@@ -26,11 +26,11 @@ File Description:
 
 /* Get file lines content function
 ----------------------------------------------------------------
- * Change the content of the file to line separate and line size
+ * Change the content of the file to line separate
 ----------------------------------------------------------------
 ##  content -> content of the file
 ----------------------------------------------------------------
-##  return -> the line with theire size and content separate
+##  return -> the line with theire content separate
 */
 array_t *get_file_lines(char *content)
 {
